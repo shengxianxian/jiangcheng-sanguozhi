@@ -42,3 +42,18 @@ HTML5、CSS3、原生 JavaScript、SVG、GitHub Actions、GitHub Pages。无数�
 
 ## 开源许可
 原创代码采用 MIT License。引用资料的权利归原发布机构或作者所有。
+
+
+## 页面预览
+
+![江城三国志首页预览](docs/home-preview.svg)
+
+系统架构图： [docs/architecture.svg](docs/architecture.svg)。完整页面截图已随课程提交 Word 文档与项目源码压缩包提供。
+
+## 团队信息
+
+团队成员与建议分工见 [docs/TEAM.md](docs/TEAM.md)。最终提交前请由全体成员核对实际贡献比例。
+
+## 最终提交检查
+
+请按 [docs/SUBMISSION_CHECKLIST.md](docs/SUBMISSION_CHECKLIST.md) 完成仓库改名、Pages 发布设置和地址核验。
